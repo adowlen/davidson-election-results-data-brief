@@ -1,0 +1,36 @@
+rows=3349
+server_count=3349
+COUNTER OBJECTID nulls=0 unique=3349
+COUNTER Name nulls=0 unique=1364
+COUNTER District_ID nulls=0 unique=845
+COUNTER Race_Party nulls=2125 unique=2
+  [('nan', 2125), ('DEM', 788), ('REP', 436)]
+COUNTER Candidate_Party nulls=1409 unique=5
+  [('nan', 1409), ('DEM', 877), ('NON', 497), ('REP', 475), ('IND', 77), ('GEN', 14)]
+COUNTER Total_Votes nulls=353 unique=1727
+COUNTER Absentee_Votes nulls=353 unique=597
+COUNTER Early_Votes nulls=0 unique=1681
+COUNTER Poll_Votes nulls=353 unique=1482
+COUNTER Failsafe_Votes nulls=1757 unique=2
+  [('nan', 1757), ('0.0', 1577), ('1.0', 15)]
+COUNTER Provisional_Votes nulls=1757 unique=68
+COUNTER Precincts_Reporting nulls=0 unique=22
+  [('179', 1845), ('161', 1314), ('6', 36), ('5', 29), ('58', 24), ('20', 11), ('23', 11), ('27', 10), ('7', 10), ('18', 8), ('4', 8), ('22', 7), ('17', 6), ('55', 5), ('9', 5), ('1', 5), ('25', 3), ('24', 3), ('30', 3), ('53', 2), ('3', 2), ('8', 2)]
+COUNTER Precincts nulls=0 unique=22
+  [('179', 1845), ('161', 1314), ('6', 36), ('5', 29), ('58', 24), ('20', 11), ('23', 11), ('27', 10), ('7', 10), ('18', 8), ('4', 8), ('22', 7), ('17', 6), ('55', 5), ('9', 5), ('1', 5), ('25', 3), ('24', 3), ('30', 3), ('53', 2), ('3', 2), ('8', 2)]
+COUNTER Race_ID nulls=0 unique=157
+COUNTER Candidate_Row_ID nulls=475 unique=291
+COUNTER Election_ID nulls=1471 unique=15
+  [('nan', 1471), ('220503.0', 335), ('240305.0', 308), ('220804.0', 278), ('260505.0', 211), ('260806.0', 189), ('230803.0', 152), ('240801.0', 107), ('261103.0', 96), ('221108.0', 75), ('241105.0', 69), ('230914.0', 25), ('251007.0', 17), ('251202.0', 7), ('260317.0', 5), ('230615.0', 4)]
+COUNTER Election_Name nulls=0 unique=23
+  [('State Primary and County General', 696), ('Davidson County Primary', 335), ('Presidential Preference and County Primaries', 308), ('Presidential Preference Davidson County Primary', 290), ('STATE PRIMARY COUNTY GENERAL', 261), ('Presidential Preference Primary', 215), ('County Primary Election', 211), ('State and Federal General Election', 171), ('Metropolitan General Election and Special Elections', 152), ('Metropolitan General Election', 151), ('County Primary & Transit Refer', 150), ('Presidential General Election', 136), ('State General Election', 101), ('PRESIDENTIAL AND STATE GENERAL', 50), ('Metropolitan Government', 36), ('Metropolitan Runoff Election and Special General', 25), ('MAYOR SPECIAL ELECTION', 22), ('Special Primary Election US Congress District 07', 17), ('Special General Election US Congress District 07', 7), ('Berry Hill Municipal Election', 5), ('Special Primary Election House District 52', 4), ('DISTRICT 1 SPECIAL ELECTION', 3), ('VICE MAYOR RUNOFF', 3)]
+COUNTER Election_Date nulls=0 unique=29
+COUNTER Row_ID nulls=0 unique=3349
+COUNTER LastUpdated nulls=0 unique=31
+rows_with_total=2996 mode_gt_total=0 mode_eq=2204 mode_lt=792
+failsafe/provisional present rows=1592 diff_equals_fs_plus_pv=1592
+rows_total_null=353 by election: Counter({'State Primary and County General': 278, 'State and Federal General Election': 75})
+early_only_null_total_rows early_sum=2479287 absentee_null=353 poll_null=353
+distinct elections (name+date)=30 date_range=2016-03-07..2026-11-03
+total_votes negative=0 early negative=0
+AUDIT PASS

@@ -1,0 +1,13 @@
+{
+ "pass": true,
+ "checks": {
+  "rows": true,
+  "rows_with_total": true,
+  "pooled_early_pct": true,
+  "mode_never_exceeds_total": true,
+  "pg2024_early": true,
+  "pg2020_absentee": true,
+  "usable_elections": true
+ },
+ "pooled_total": 20740592.0
+}
